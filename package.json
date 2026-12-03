@@ -72,5 +72,8 @@
       "installerHeaderIcon": "assets/icon.ico",
       "shortcutName": "Tag Fixer"
     }
+  },
+  "overrides": {
+    "tar": "^8.1.1"
   }
 }
