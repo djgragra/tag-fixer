@@ -61,7 +61,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
       # exiftool is the independent reader of the cross-check tests (they are skipped without it)
       - run: sudo apt-get update && sudo apt-get install -y libimage-exiftool-perl
       - run: npm ci
@@ -111,7 +111,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
         run: npm ci
