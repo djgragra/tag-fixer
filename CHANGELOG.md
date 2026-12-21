@@ -1,5 +1,12 @@
 # Changelog
 
+## 26.12.1 — 2026-12-21
+
+Maintenance release. Nothing changes in how the app works.
+
+- **The user manual is now attached to the release** in English, Italian and Spanish (three PDFs next to the installers, listed in `SHA256SUMS.txt`) and linked from the tool page on onairgarage.com. The text of the manual is the one already in the repository.
+- Security: the `tar` dependency of the build tools is overridden to `^8.1.1` (build tooling only; it is not part of the app).
+
 ## 26.10.4 — 2026-10-22
 
 - **macOS (Apple Silicon)**: the app is now signed ad hoc when it is packaged, so an Apple Silicon Mac no longer says it is "damaged" and can open it after *System Settings → Privacy & Security → Open Anyway*. If you installed an earlier version and it will not open, run `xattr -cr "/Applications/Tag Fixer.app" && codesign --force --deep -s - "/Applications/Tag Fixer.app"` in Terminal. The build checks the signature of the app inside both disk images.
